@@ -36,7 +36,7 @@ gem "image_processing", "~> 1.2"
 gem "rack-cors"
 
 # Soft deletes for ActiveRecord [https://github.com/jhawthorn/discard]
-gem "discard", "~> 1.3"
+gem "discard", "~> 2.0"
 
 # JSON Web Token for authentication [https://github.com/jwt/ruby-jwt]
 gem "jwt"
